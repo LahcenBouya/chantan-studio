@@ -1,2 +1,2 @@
-# chantan-studio
-ai vibe coding
+
+#ai vibe coding
